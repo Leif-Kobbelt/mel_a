@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Hausmodell V8.4 – 3D-Ansicht",
+  "short_name": "Haus V8.4",
+  "description": "3D-Modell des Einfamilienhauses mit Garten, Sonnenstand, Grundrissen und Foto-Rendering",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#cfd8e0",
+  "theme_color": "#cfd8e0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
