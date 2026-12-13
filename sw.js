@@ -2,7 +2,7 @@
    Alle Dateien werden beim ersten Start zwischengespeichert. Danach startet die App
    immer aus dem Cache (auch ohne Internet) und lädt im Hintergrund neue Versionen nach,
    die beim nächsten Start angezeigt werden. */
-const CACHE = 'haus-v6';
+const CACHE = 'haus-v7';
 const ASSETS = [
   './',
   './index.html',
